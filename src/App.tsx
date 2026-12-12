@@ -353,9 +353,7 @@ export default function App() {
             Source on GitHub
           </a>{' '}
           · Released under the MIT License.
-        </p>
-        <p className="mt-1 text-slate-400">Root Locus Calculator &amp; Visualizer — Aberth–Ehrlich roots, Hungarian branch tracking, KaTeX solutions.</p>
-      </footer>
+        </p>      </footer>
     </div>
   );
 }
