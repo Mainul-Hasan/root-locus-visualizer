@@ -2,13 +2,16 @@
 
 **© 2026 Mohammad Mainul Hasan** — [LinkedIn](https://www.linkedin.com/in/mohammad-mainul-hasan/) · Released under the [MIT License](LICENSE).
 
+### ▶ Live app: **https://root-locus-visualizer.netlify.app/**
+
 An interactive root-locus tool for Control Systems courses: enter G(s)H(s) (or a unity-feedback
 closed-loop T(s)) and get the full step-by-step construction rendered with KaTeX, plus a zoomable,
 interactive s-plane.
 
 ## Use it
 
-Open **`Root-Locus-Visualizer.html`** in any modern browser (double-click; it works offline, no install).
+Use it online at **https://root-locus-visualizer.netlify.app/**, or open the single-file build
+(`npm run build` → `dist/index.html`) in any modern browser — it works offline, no install.
 
 ## Features
 
